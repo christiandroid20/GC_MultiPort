@@ -1,0 +1,14 @@
+/build/
+/logs/
+/references/gcrecomp/
+/references/aurora/
+/games/GFWE78/run_*/
+**/*.iso
+**/*.gcm
+**/*.wbfs
+**/*.dol
+**/*.exe
+**/*.dll
+**/*.o
+**/*.obj
+**/*.log
